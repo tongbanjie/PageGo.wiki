@@ -5,21 +5,21 @@ PageGo是一个轻量的单页面框架，它能让你进行快速的单页面�
 + 整合了页面状态恢复，页面间传值，手势返回等有用的功能;
 
 # 快速开始
-+ [准备开始](../prepare)
-+ [小试牛刀](../trygo)
-+ [通过样例来体验](../demo)
++ [准备开始](prepare)
++ [小试牛刀](trygo)
++ [通过样例来体验](demo)
 
 # API
-+ [init](../init)
-+ [go](../go)
-+ [back](../back)
++ [init](init)
++ [go](go)
++ [back](back)
 
 # 页面设置
-+ [页面属性](../defaultProps)
-+ [页面布局](../layout)
++ [页面属性](defaultProps)
++ [页面布局](layout)
 
 # 状态管理
-+ [React Context](../Context)
-+ [Redux](../redux)
++ [React Context](Context)
++ [Redux](redux)
 
 
