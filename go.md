@@ -33,3 +33,5 @@ go方法定义应用需要前往或跳转的页面。
 * 注意，请不要再param中带入任何函数，因为这些函数可能在传递后无法生效。
 
 
+# replace
+类似于window.location.replace方法, 参数与go方法一致
