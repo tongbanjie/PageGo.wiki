@@ -1,6 +1,9 @@
+
+**在使用PageGo进行页面开发时，你需要做一些准备工作，只需三步就可以了**
+
 ### 步骤一
 
-定义单页面的入口文件，并使用pagego进行初始化
+创建单页面的入口文件，并使用pagego进行初始化
 
 main.js:
 ```js
@@ -39,7 +42,9 @@ export default {
 1. 使用PageGo.go方法时将key作为第一个参数，PageGo将直接渲染这个页面;
 2. 在实际开发过程中可能页面较多，维护这个列表是一个麻烦的工作，因此你可以通过自动构建工具去产生这个列表，就像[demo](https://github.com/tongbanjie/PageGo/tree/master/demo/normal)中做的那样。
 
-对于这个列表，**建议使用Dynamic Imports方式**进行注册，这样PageGo会对这些页面进行按需加载，而不是一次性全部加载完。
+**按需加载**
+
+对于这个引用列表，**建议使用Dynamic Imports方式**进行引用，这样PageGo会对这些页面进行按需加载，而不是一次性全部加载完。
 ```js
 export default {
   "index": function(){
