@@ -1,6 +1,6 @@
 
 ## Context
-PageGo支持React的Context，这能让你轻量的管理全局状态, 你可以安装[demo](https://github.com/tongbanjie/PageGo/tree/master/demo/context)体验。
+PageGo支持React的Context，这能让你轻量的管理全局状态, 在大部分情形下这种模式能满足你的需求, 你可以安装[demo](https://github.com/tongbanjie/PageGo/tree/master/demo/context)体验。
 
 #### 设置及初始化Context模式
 使用Context首先要在PageGo.init中设置initContext, initContext是你的全局状态的初始值。
