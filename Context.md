@@ -91,3 +91,11 @@ export default ShowNumber;
 ```js
   const {state, setContext} = useContext(Context);
 ```
+
+### useReducer
+
+在init参数中添加initContext的同时，添加reducer参数会被认为是useReducer子模式。
+
+reducer参数即useReducer接受的第一个参数，initContext在这里会被认为是第二个参数。
+
+这样你可以在页面组件中使用this.props.dispatch来派发reducer了。
